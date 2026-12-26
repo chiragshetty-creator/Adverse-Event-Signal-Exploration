@@ -1,8 +1,21 @@
-# Adverse event signal exploration
+# Adverse Event Signal Exploration
 
-- `notebooks/03_signal_exploration.ipynb`: cleaning, counts, PRR and charts
-- `signal_report.docx`: findings for expert review
+This project studies 1,600 de-identified reports for 8 fictional medicines.
 
-Top unlisted pairs that require review: Kymzora with pancreatitis, Velunex with syncope. Counts do not prove cause.
+## What was done
+- Cleaned the reaction spellings
+- Counted reports and serious cases
+- Checked unlisted reactions using PRR
 
-**AI use:** this project was prepared with help from Claude AI.
+## Result
+Two pairs need expert review:
+- Kymzora and pancreatitis
+- Velunex and syncope
+
+This does not prove that the medicines cause these reactions.
+
+## Files
+- `notebooks/`: analysis
+- `data/`: data files
+- `signal_report.docx`: report
+
